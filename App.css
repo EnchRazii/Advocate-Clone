@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@keyframes slideStop {
+  0% {
+    transform: translateX(0);
+  }
+  80% {
+    transform: translateX(68px); /* stops near end of w-20 (80px wide) */
+  }
+  100% {
+    transform: translateX(68px);
+  }
+}
+
+.animate-slide-stop {
+  animation: slideStop 1.5s ease-in-out forwards;
+}
+
