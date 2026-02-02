@@ -64,11 +64,6 @@ const AboutSection = () => {
         </div>
       </div>
 
-      {/* Scroll to Top Button
-      <button className="fixed bottom-6 right-6 bg-red-600 text-white p-3 rounded-full shadow-lg hover:bg-red-700">
-        ↑
-      </button> */}
-
 
 
 

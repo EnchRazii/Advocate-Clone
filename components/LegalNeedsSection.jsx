@@ -3,7 +3,7 @@ import React from "react";
 export default function LegalNeedsSection() {
   return (
     <>
-      <section className="flex flex-col md:flex-row items-center justify-between px-8 md:px-16 py-16 bg-white">
+      <section className="flex flex-col md:flex-row items-center justify-between px-8 md:px-16 py-16 bg-gray-50">
         {/* Left Side - Text */}
         <div className="md:w-1/2 mb-8 md:mb-0 -ml-90">
           <p className="text-gray-600 mb-2">Learn more about your legal issue</p>
@@ -23,7 +23,7 @@ export default function LegalNeedsSection() {
       </section>
       
       {/* Second Section - About Us */}
-       <section className="py-16 bg-white">
+       <section className="py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           {/* Left Image */}
@@ -73,7 +73,7 @@ export default function LegalNeedsSection() {
         <h2 className="text-2xl font-semibold text-gray-900 mb-8 text-center">Team</h2>
         <div className="grid grid-cols-3 sm:grid-cols-2 lg:grid-cols-3 gap-6 ">
           {/* Card 1: Dr Arvind Singhathiya */}
-          <div className="bg-white p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
+          <div className="bg-gradient-to-r from-blue-500 to-yellow-500 p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
             <img
               src="https://www.legalkart.com/frontend/client_base_web/layout-optim/about-us-redesign/arvind.png" // Replace with actual image URL
               alt="Dr Arvind Singhathiya"
@@ -88,7 +88,7 @@ export default function LegalNeedsSection() {
           </div>
 
           {/* Card 2: Partha Sen */}
-          <div className="bg-white p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
+          <div className="bg-gradient-to-r from-blue-500 to-yellow-500 p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
             <img
               src="https://www.legalkart.com/frontend/client_base_web/layout-optim/about-us-redesign/partho.png" // Replace with actual image URL
               alt="Partha Sen"
@@ -103,7 +103,7 @@ export default function LegalNeedsSection() {
           </div>
 
           {/* Card 3: Deepak Prajapati */}
-          <div className="bg-white p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
+          <div className="bg-gradient-to-r from-blue-500 to-yellow-500 p-6 rounded-lg shadow-lg border border-gray-200 text-center hover:scale-105 hover:shadow-xl">
             <img
               src="https://www.legalkart.com/frontend/client_base_web/layout-optim/about-us-redesign/deepak.png" // Replace with actual image URL
               alt="Deepak Prajapati"

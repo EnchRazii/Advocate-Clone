@@ -15,7 +15,7 @@ import ContactUsPage from './components/ContactUsPage';
 import CaseDetailsPAge from './components/CaseDetailsPAge';
 import BlogPage from './components/BlogPage';
 import SigIn from './components/SigIn';
-import SignUpForm from './components/SignUpForm';
+
 import AuthPage from './components/AuthPage';
 import TalkToLawyer from './components/TalkToLawyer';
 import AskLawyerSection from './components/AskLawyerSection';
@@ -23,6 +23,12 @@ import LegalNeedsSection from './components/LegalNeedsSection';
 import OurService from './components/OurService';
 import DowaryCaseLaw from './components/DowaryCaseLaw';
 import TrafficChallanSection from './components/TrafficChallanSection';
+import LogIn from './components/LogIn';
+import OurCompany from './components/OurCompany';
+import OurLidership from './components/OurLidership';
+import CultureResponsibilitySection from './components/CultureResponsibilitySection.jsx';
+import RuleOfLaw from './components/RuleOfLaw';
+import OurPurpose from './components/OurPurpose.jsx';
 // Home Page Component
 const HomePage = () => {
   return (
@@ -42,11 +48,11 @@ const HomePage = () => {
 function App() {
   return (
     <Router>
-      <div className="App">
+      <div className="App w-full min-w-full overflow-x-hidden">
         <Routes>
           {/* Login page without navbar and footer */}
           <Route path="/sigin" element={<SigIn/>} />
-          <Route path="/signup" element={<SignUpForm />} />
+       
           {/* Remove duplicate or incorrect route for TalkToLawyer */}
           {/* <Route path="/signup" element={<AuthPage />} /> */}
 
@@ -63,12 +69,22 @@ function App() {
                 <Route path="/ask-lawyer" element={<AskLawyerSection />} />
                 
                 <Route path="/about-page" element={<LegalNeedsSection />} />
-                <Route path="/ourservices" element={<OurService />} />
+                <Route path="/our-services" element={<OurService />} />
                 <Route path="/dowarycaselaw" element={<DowaryCaseLaw />} />
                 <Route path="/trafficchallan" element={<TrafficChallanSection />} />
                 <Route path="/challan" element={<TrafficChallanSection />} />
+                <Route path="/login" element={<LogIn />} />
+                <Route path="/our-company" element={<OurCompany />} />
+                <Route path="/our-leadership" element={<OurLidership />} />
+                <Route path="/culture-and-responsibility" element={<CultureResponsibilitySection />} />
+                <Route path="/rule-of-law" element={<RuleOfLaw />} />
+                <Route path="/our-purpose" element={<OurPurpose />} />
+
+                {/* Cart page without Navbar and Footer */}
+                
 
               </Routes>
+              
               <Footer />
             </>
           } />

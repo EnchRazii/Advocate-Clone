@@ -124,7 +124,7 @@ const StyledWrapper = styled.div`
 export default function TeamSection() {
   return (
     <section className="py-16 bg-gray-50 mb-20 mt-15">
-      <div className="max-w-6xl mx-auto px-4 text-center">
+      <div className="max-w-7xl mx-auto px-4 text-center">
         {/* Heading */}
         <h2 className="text-3xl font-bold text-gray-900">Team Mates</h2>
 
@@ -138,12 +138,24 @@ export default function TeamSection() {
         </div>
 
         {/* Team Grid */}
-        <div className="mt-10 grid grid-cols-3 md:grid-cols-1 lg:grid-cols-3 gap-8 justify-items-center">
-          {teamMembers.map((member, index) => (
-            <TeamCard key={index} member={member} />
-          ))}
-        </div>
-      </div>
+     <div 
+  className="
+    grid 
+    grid-cols-3        /* 📱 Mobile: 1 column */
+    sm:grid-cols-2     /* 📱 Tablet: 2 column */
+    md:grid-cols-3     /* 💻 Desktop: 3 column */
+    gap-8 
+    max-w-6xl mx-auto px-4
+    place-items-center
+  "
+>
+  {teamMembers.map((member, index) => (
+    <div className="w-full max-w-sm">   {/* 📱 Mobile width control */}
+      <TeamCard key={index} member={member} />
+    </div>
+  ))}
+</div>
+</div>
     </section>
   );
 }

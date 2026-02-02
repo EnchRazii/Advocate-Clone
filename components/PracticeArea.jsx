@@ -53,11 +53,7 @@ const PracticeArea = () => {
           ))}
         </div>
       </div>
-      <button className="fixed bottom-8 right-8 bg-[#FF9B00] text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-[#FF9B00] transition-colors duration-300">
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 15l7-7 7 7" />
-        </svg>
-      </button>
+     
     </section>
   );
 };

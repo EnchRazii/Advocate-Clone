@@ -39,9 +39,9 @@ export default function LogIn() {
             className="w-full border border-gray-300 rounded-md px-4 py-3 mb-4 focus:outline-none focus:ring-2 focus:ring-[#124076]"
           />
 
-          <button className="w-full bg-[#FF9B00] text-white py-3 rounded-md font-semibold hover:bg-[#FF9B00] transition">
+        <button className="w-full bg-[#FF9B00] text-white py-3 rounded-md font-semibold hover:bg-[#FF9B00] transition">
             Login
-          </button>
+          </button> 
 
           <p className="mt-6 text-center text-gray-600">
             Not Registered Yet?{" "}

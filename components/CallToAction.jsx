@@ -189,12 +189,29 @@ const StyledWrapper = styled.div`
 
 const CallToAction = () => {
   return (
-    <div className="bg-[#FF9B00] text-white flex justify-between items-center px-4 py-20">
-      <div>
-        <h2 className="text-2xl font-bold ml-50">Get Your Answer In Just 5 Minutes</h2>
-        <p className="text-sm ml-50">Checking your loan options does not affect your credit scores</p>
-      </div>
-      <div className="mr-50">
+  <div
+    className="bg-[#FF9B00] text-white 
+      flex flex-col flex-row 
+      justify-center items-center 
+      px-4 py-20 
+      text-center md:text-left 
+      gap-6 md:gap-0"
+  >
+      {/* TEXT SECTION */}
+      <div
+        className="w-full md:w-auto mb-6 md:mb-0"
+      >
+        <h2 className="text-2xl font-bold">
+          Get Your Answer In Just 5 Minutes
+        </h2>
+        <p className="text-sm">
+          Checking your loan options does not affect your credit scores
+        </p>
+    </div>
+      {/* BUTTON SECTION */}
+      <div
+        className="w-full md:w-auto flex justify-center md:justify-end"
+      >
         <VoltageButton />
       </div>
     </div>

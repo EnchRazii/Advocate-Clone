@@ -23,7 +23,7 @@ const enquiries = [
   },
   {
     city: "Ludhiana",
-    text: "I want to know that My grandfather is expired few months back and after that my father mother and grandmother is supporting to small brother even they are selling a shop and giving all payments to my small brother favour He is married and not having any child I m married with 2 kids Parents are not giving to us from ancestral property",
+    text: "I want to know that My grandfather is expired few months back and after that my father mother and grandmother is supporting to small brother even they are selling a shop and giving all payments to my small brother favour He is married and not having any child ",
   },
   {
     city: "Gurgaon",
@@ -38,8 +38,8 @@ const enquiries = [
     text: "Girl is hindu and boy is muslim",
   },
   {
-    city: "Mumbai",
-    text: "Two brothers were tenant of a landlord in a commercial property.One brother had one son and a daughter (both minor) when he got divorced with his wife.The children's went into mother's custody at the time of divorce and after some years the husband (co tenant) also died. Now can the children of the deceased brother(co tenant) claim the right",
+    city: "Bihar",
+    text: "Two brothers were tenant of a landlord in a commercial property.One brother had one son and a daughter (both minor) when he got divorced with his wife.The children's went into mother's custody at the time of divorce and after some ",
   },
   {
     city: "Armoor",

@@ -6,7 +6,7 @@ const StyledWrapper = styled.div`
     position: relative;
     width: 220px;
     height: 320px;
-    background: white;
+    background: linear-gradient(135deg, rgba(18, 64, 118, 0.9), rgba(255, 155, 0, 0.4));
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -17,6 +17,8 @@ const StyledWrapper = styled.div`
     cursor: pointer;
     padding: 20px;
     box-sizing: border-box;
+    border: 1px solid #ead42dff;
+    color: white;
   }
 
   .card-header {
@@ -48,7 +50,7 @@ const StyledWrapper = styled.div`
     justify-content: center;
     font-size: 25px;
     font-weight: bold;
-    background: linear-gradient(135deg, rgba(18, 64, 118, 0.5), rgba(255, 155, 0, 0.4));
+    background: linear-gradient(135deg, rgba(255, 155, 0, 0.4), rgba(18, 64, 188, 0.5));
     transition: all 0.5s;
   }
 
@@ -73,7 +75,8 @@ const StyledWrapper = styled.div`
   }
 
   .card:hover:after {
-    content: "HELLO";
+    content: "Raziya";
+    color: white;
   }
 `;
 
@@ -83,9 +86,9 @@ const StyledCard = ({ city, text }) => {
       <div className="card">
         <div className="card-header">
           <div className="user-icon">👤</div>
-          <h3 style={{ color: 'green', fontWeight: 'bold', margin: 0 }}>{city},</h3>
+          <h3 style={{ color: 'white', fontWeight: 'bold', margin: 0 }}>{city},</h3>
         </div>
-        <p style={{ color: '#333', fontSize: '14px' }}>{text}</p>
+        <p style={{ color: '#fff', fontSize: '14px' }}>{text}</p>
       </div>
     </StyledWrapper>
   );

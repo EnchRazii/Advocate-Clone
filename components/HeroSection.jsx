@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 
 const HeroSection = () => {
   return (
-    <div className="relative bg-cover bg-center h-[646px]" style={{ backgroundImage: "url('https://themewagon.github.io/justlaw/assets/img/hero/h1_hero.jpg')" }}>
+  <div id="hero-section" className="relative bg-cover bg-center h-[646px] w-screen min-w-full" style={{ backgroundImage: "url('https://themewagon.github.io/justlaw/assets/img/hero/h1_hero.jpg')" }}>
       <div className="absolute inset-0  "></div>
-      <div className="relative z-10 flex flex-col justify-center items-start h-full text-white p-8 md:p-20">
+  <div className="relative z-10 flex flex-col justify-center items-start h-full text-white px-0 py-8 md:p-20 w-full">
        <style>
 {`
 @keyframes slideUpFromBox {
@@ -27,11 +27,11 @@ const HeroSection = () => {
 
 <div className="absolute inset-0 bg-black opacity-30"></div>
 
-<div className="relative z-10 flex flex-col justify-center items-start h-full text-white p-8 md:p-20 animate-from-box">
-  <p className="md:text-2xl font-light text-gray-200 ml-5">
+<div className="relative z-10 flex flex-col justify-center items-start h-full text-white px-0 py-8 md:p-20 animate-from-box w-full">
+  <p className="md:text-2xl font-light text-gray-200">
     Professional Lawyers
   </p>
-  <h1 className="text-5xl md:text-6xl font-serif my-4 text-black ml-5">
+  <h1 className="text-5xl md:text-6xl font-serif my-4 text-black">
     We Will Fight
     <br />
     For You Like A Friend
@@ -41,8 +41,8 @@ const HeroSection = () => {
   
 </div>
 
-         <div className="absolute bottom-0 left-0 w-full flex justify-start ">
-      <div className="bg-[#FF9B00] p-10 flex items-center justify-between w-full max-w-2xl ">
+      <div className="absolute bottom-0 left-0 w-full flex justify-start">
+    <div className="bg-[#FF9B00] p-4 md:p-10 flex items-center justify-between w-full mr-220">
         {/* Text - Left to Right Animation */}
         <motion.div
           className="text-white"
@@ -50,8 +50,8 @@ const HeroSection = () => {
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <p className="text-sm ml-35">Schedule a Free Consultation 24/7</p>
-          <p className="text-3xl font-bold mt-2 ml-35">01654.066.456</p>
+          <p className="text-sm ">Schedule a Free Consultation 24/7</p>
+          <p className="text-3xl font-bold mt-2">01654.066.456</p>
         </motion.div>
 
         {/* Video Popup Button - Right to Left Animation */}
@@ -59,7 +59,7 @@ const HeroSection = () => {
           initial={{ x: 200, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-          className="ml-64"
+          className=" md:-mr-18"
         >
           <a 
             className="popup-video ani-btn inline-block" 
@@ -86,6 +86,21 @@ const HeroSection = () => {
       </div>
     </div>
       </div>
+      <button 
+        className="fixed bottom-8 right-8 bg-[#FF9B00] text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-[#FF9B00] transition-colors duration-300"
+        onClick={() => {
+          const hero = document.getElementById('hero-section');
+          if (hero) {
+            hero.scrollIntoView({ behavior: 'smooth' });
+          } else {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        }}
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 15l7-7 7 7" />
+        </svg>
+      </button>
     </div>
   );
 };
